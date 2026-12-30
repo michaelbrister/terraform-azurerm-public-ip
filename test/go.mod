@@ -1,4 +1,4 @@
-module github.com/michaelbrister/tf-module-azurerm-public-ip/test
+module github.com/michaelbrister/terraform-azurerm-public-ip/test
 
 go 1.26.0
 

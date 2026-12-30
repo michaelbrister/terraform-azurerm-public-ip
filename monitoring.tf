@@ -1,5 +1,5 @@
 module "monitor_metric_alert" {
-  source   = "git::https://github.com/michaelbrister/tf-module-azurerm-monitor-metric-alert.git?ref=v0.1.0"
+  source   = "git::https://github.com/michaelbrister/terraform-azurerm-monitor-metric-alert.git?ref=v0.1.0"
   for_each = var.monitoring.enabled ? var.monitoring.alerts : {}
 
   workload            = var.workload

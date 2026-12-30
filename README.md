@@ -10,7 +10,7 @@ Place the calling root beside this module, configure AzureRM there and replace t
 
 ```hcl
 module "public_ip" {
-  source              = "../tf-module-azurerm-public-ip"
+  source              = "../terraform-azurerm-public-ip"
   workload            = "orders"
   environment         = "dev"
   resource_group_name = "rg-orders"
@@ -22,9 +22,9 @@ module "public_ip" {
 
 Terraform downloads these monitoring modules from GitHub at v0.1.0 during initialization.
 
-- `tf-module-azurerm-monitor-activity-log-alert`
-- `tf-module-azurerm-monitor-diagnostic-setting`
-- `tf-module-azurerm-monitor-metric-alert`
+- `terraform-azurerm-monitor-activity-log-alert`
+- `terraform-azurerm-monitor-diagnostic-setting`
+- `terraform-azurerm-monitor-metric-alert`
 
 Run `make test` for offline checks, `make test-integration` for mocked provider plans and example validation, and `make check` for formatting, validation, TFLint, Trivy, documentation and tests. Refresh documentation with `make docs`. No live deployment is required.
 
@@ -46,9 +46,9 @@ Run `make test` for offline checks, `make test-integration` for mocked provider 
 
 | Name | Source | Version |
 | ---- | ------ | ------- |
-| <a name="module_activity_alert"></a> [activity\_alert](#module\_activity\_alert) | git::https://github.com/michaelbrister/tf-module-azurerm-monitor-activity-log-alert.git | v0.1.0 |
-| <a name="module_diagnostics"></a> [diagnostics](#module\_diagnostics) | git::https://github.com/michaelbrister/tf-module-azurerm-monitor-diagnostic-setting.git | v0.1.0 |
-| <a name="module_monitor_metric_alert"></a> [monitor\_metric\_alert](#module\_monitor\_metric\_alert) | git::https://github.com/michaelbrister/tf-module-azurerm-monitor-metric-alert.git | v0.1.0 |
+| <a name="module_activity_alert"></a> [activity\_alert](#module\_activity\_alert) | git::https://github.com/michaelbrister/terraform-azurerm-monitor-activity-log-alert.git | v0.1.0 |
+| <a name="module_diagnostics"></a> [diagnostics](#module\_diagnostics) | git::https://github.com/michaelbrister/terraform-azurerm-monitor-diagnostic-setting.git | v0.1.0 |
+| <a name="module_monitor_metric_alert"></a> [monitor\_metric\_alert](#module\_monitor\_metric\_alert) | git::https://github.com/michaelbrister/terraform-azurerm-monitor-metric-alert.git | v0.1.0 |
 
 ## Resources
 

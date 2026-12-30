@@ -1,5 +1,5 @@
 module "diagnostics" {
-  source                     = "git::https://github.com/michaelbrister/tf-module-azurerm-monitor-diagnostic-setting.git?ref=v0.1.0"
+  source                     = "git::https://github.com/michaelbrister/terraform-azurerm-monitor-diagnostic-setting.git?ref=v0.1.0"
   count                      = var.monitoring.enabled && var.monitoring.diagnostics != null ? 1 : 0
   workload                   = var.workload
   environment                = var.environment
